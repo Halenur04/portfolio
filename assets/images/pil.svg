@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="29.2229" height="29" viewBox="-2 -2 29.2229 29" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 28">
+<g id="Vector 5">
+<use xlink:href="#stroke0_0_119" stroke="#2E4B3C"/>
+</g>
+<g id="Line 17">
+<use xlink:href="#stroke1_0_119" fill="#2E4B3C"/>
+</g>
+<g id="Line 18">
+<line x1="0.76388" y1="20.3046" x2="6.76388" y2="24.1586" stroke-width="2" stroke="#2E4B3C"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_119" d="M11.5002 1.07887C38.4393 -0.360356 16.5121 18.347 1.47636 20.7453" stroke-width="2"/>
+<path id="stroke1_0_119" d="M0.942649 21.2068L1.8853 21.5405L5.40218 15.5013L4.45953 15.1675L3.51688 14.8338L0 20.873L0.942649 21.2068Z"/>
+</defs>
+</svg>

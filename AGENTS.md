@@ -55,7 +55,7 @@ portfolio/
 
 # Andre vigtige ting ift. jeres projekt
 
-- Følg mit [Figma-design](https://www.figma.com/design/HDgfRkAfvsoAcv5Wc6OgJw/Portfolio-eksamen-1-semester-aa-Copy-?node-id=0-1), herunder farver, typografi, billeder, afstande og visuelt hierarki. Kontrollér værdierne i designet frem for at gætte.
+- Følg mit [Figma-design](https://www.figma.com/design/jcUSyBUbRjkgR7Qi4X4yIA/Halenur--Portfolio-eksamen-1-semester.?node-id=0-1), herunder farver, typografi, billeder, afstande og visuelt hierarki. Kontrollér værdierne i designet frem for at gætte.
 - Tilpas desktopdesignet responsivt til mobil og tablet. Afklar nødvendige layoutændringer, hvor der ikke foreligger et mobildesign.
 - Bevar godkendte tekster, billeder, CTA'er og navigation. Markér den aktive side korrekt.
 - Genskab kun de aftalte interaktioner fra Figma, herunder navnets skriveeffekt én gang ved indlæsning og manuel betjening af billedgalleriet. Tilføj ikke nye animationer.
