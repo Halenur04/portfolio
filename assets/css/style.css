@@ -97,12 +97,17 @@ footer .bar > a:last-child { font-size: 1.5rem; font-weight: 500; }
 
 .button:hover, .projects article:hover .button { background: var(--dark-hover); }
 .light { color: var(--green); background: var(--light); }
+.button.light:not(:focus-visible) {
+    outline: 1px solid var(--dark-hover);
+    outline-offset: -1px;
+}
 .light:hover { background: var(--light-hover); }
 
 /* Forside */
 .hero {
     --hero-image: url("../images/arbejdsplads.webp");
-    background: linear-gradient(#2e4b3c33, #2e4b3c33), linear-gradient(#0000004d, #0000004d),
+    --hero-overlay: linear-gradient(rgb(0 0 0 / 35%), rgb(0 0 0 / 35%));
+    background: linear-gradient(#2e4b3c33, #2e4b3c33), var(--hero-overlay),
                 var(--hero-image) center / cover;
     color: white;
     text-align: center;
@@ -117,6 +122,18 @@ footer .bar > a:last-child { font-size: 1.5rem; font-weight: 500; }
 
 @media (max-width: 30rem) {
     .hero { --hero-image: url("../images/arbejdsplads-mobil.webp"); }
+}
+
+/* Under 500 px kræver den mindre uddannelsestitel højere kontrast. */
+@media (width < 500px) {
+    .hero {
+        --hero-overlay: linear-gradient(
+            rgb(0 0 0 / 35%) 27%,
+            rgb(0 0 0 / 50%) 46%,
+            rgb(0 0 0 / 50%) 58%,
+            rgb(0 0 0 / 35%) 77%
+        );
+    }
 }
 
 .hero h1 {

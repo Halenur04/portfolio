@@ -20,6 +20,7 @@ document.addEventListener('click', event => {
     if (link.href !== currentPage?.href) return;
 
     event.preventDefault();
+    if (link === currentPage && menu.offsetWidth > 0) menu.focus();
     if (location.hash) history.replaceState(history.state, '', location.href.split('#')[0]);
     window.scrollTo(0, 0);
 });
